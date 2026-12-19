@@ -172,7 +172,7 @@ Try these after starting the platform:
 ## Team
 
 **Saheed Oladiipo** — Founder & Lead AI Engineer
-**NIMASA-BEAP Hackathon 2025**
+**NIMASA-BEAP Hackathon 2026**
 
 ---
 
