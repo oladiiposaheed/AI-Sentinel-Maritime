@@ -1,0 +1,1 @@
+'Isolated single-agent LangGraph package for maritime compliance.'

@@ -1,0 +1,125 @@
+# ─────────────────────────────────────────────────────────────
+# Secrets — NEVER commit
+# ─────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
+
+# ─────────────────────────────────────────────────────────────
+# Python
+# ─────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+ENV/
+
+# ─────────────────────────────────────────────────────────────
+# Node / Next.js
+# ─────────────────────────────────────────────────────────────
+node_modules/
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# ─────────────────────────────────────────────────────────────
+# Django / databases
+# ─────────────────────────────────────────────────────────────
+db.sqlite3
+db.sqlite3-journal
+*.sqlite3
+*.sqlite3-journal
+staticfiles/
+media/
+
+# ─────────────────────────────────────────────────────────────
+# OS / IDE
+# ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─────────────────────────────────────────────────────────────
+# Logs
+# ─────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─────────────────────────────────────────────────────────────
+# ML datasets — NEVER commit (hundreds of MB to GB)
+# ─────────────────────────────────────────────────────────────
+sentinel-ml/data/
+sentinel-ml/datasets/
+
+# ─────────────────────────────────────────────────────────────
+# ML training artifacts — regenerable
+# ─────────────────────────────────────────────────────────────
+sentinel-ml/runs/
+sentinel-ml/wandb/
+sentinel-ml/checkpoints/
+sentinel-ml/weights/
+sentinel-ml/exports/
+
+# ─────────────────────────────────────────────────────────────
+# Model weight formats — never commit
+# ─────────────────────────────────────────────────────────────
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.pb
+*.tflite
+*.joblib
+*.onnx
+*.bin
+*.safetensors
+
+# YOLO pretrained default weights (auto-downloaded on first run)
+yolov5*.pt
+yolov8*.pt
+yolo11*.pt
+yolov8n.pt
+yolov8s.pt
+yolov8m.pt
+yolov8l.pt
+yolov8x.pt
+
+
+# (the excludes above target data/ + weights, not source)
+# ─────────────────────────────────────────────────────────────
+!sentinel-ml/**/*.py
+!sentinel-ml/**/*.yaml
+!sentinel-ml/**/*.yml
+!sentinel-ml/**/*.json
+!sentinel-ml/**/*.md
+!sentinel-ml/**/*.txt
+!sentinel-ml/**/*.toml
+!sentinel-ml/**/*.cfg
+!sentinel-ml/**/*.ini
+!sentinel-ml/**/*.ipynb
+
+# Jupyter checkpoints (auto-generated)
+**/.ipynb_checkpoints/
+
+!ai_sentinel_maritime/models/*.onnx
+!sentinel-ml/models/*.onnx
+
+# Legacy / never needed
+ai_sentinel_maritime/data/faiss_index/index.pkl
+ai_sentinel_maritime/data/index/
