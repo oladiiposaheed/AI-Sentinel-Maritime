@@ -157,9 +157,21 @@ Takes ~13 minutes (Jina embedding rate limit).
 Try these after starting the platform:
 
 - `What are the four core Cabotage requirements for a vessel operating in Nigerian coastal trade?`
-- `What is the penalty for operating a foreign vessel without a Cabotage licence?`
+- `What is the minimum fine for contravening Section 22 (failure to register)?`
 - `What is the 2% Cabotage surcharge and how is it collected?`
 - `A vessel earns ₦50,000,000 on a coastal contract. What is the surcharge payable?`
+- `If the Nigerian joint-venture partner must hold at least 60% equity and the vessel is valued at ₦400,000,000, what is the minimum value    the Nigerian partner must contribute?`
+- `What does "in-transit call" mean under the Cabotage Act?`
+- `Explain everything about the Cabotage Act`
+- `What is the minimum equity stake a Nigerian partner must hold in a Cabotage joint venture?`
+- `What is the maximum validity period of a Cabotage waiver?`
+- `What is the minimum fine for a body corporate that provides false information under the Act?`
+- `What is the minimum fine for an individual providing false information?`
+- `What is the minimum fine for contravening Sections 3–6?`
+- `Can a vessel built abroad but forfeited to the Nigerian government be registered under the "built in Nigeria" requirement?`
+- `What is the minimum fine for contravening Section 22 (failure to register)?`
+- `What is the difference between a Cabotage waiver and a Cabotage licence?`
+- `A vessel earns ₦50,000,000 on a coastal contract. Calculate the Cabotage surcharge payable and who must remit it.`
 - `What is the interest rate for the CVFF loan?` → _correctly responds "not in documents"_
 
 ## Known limitations
