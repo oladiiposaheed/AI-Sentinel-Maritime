@@ -2,7 +2,7 @@
 
 > Grounded maritime compliance assistant for NIMASA officers — chat, voice, and vessel vision in one platform.
 
-**NIMASA-BEAP Hackathon 2025 submission** by **Saheed Oladiipo** (Founder & Lead AI Engineer).
+**NIMASA-BEAP Hackathon 2026 submission** by **Saheed Oladiipo** (Founder & Lead AI Engineer).
 
 ---
 
