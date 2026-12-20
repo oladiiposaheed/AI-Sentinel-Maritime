@@ -174,12 +174,7 @@ Try these after starting the platform:
 - `A vessel earns ₦50,000,000 on a coastal contract. Calculate the Cabotage surcharge payable and who must remit it.`
 - `What is the interest rate for the CVFF loan?` → _correctly responds "not in documents"_
 
-## Known limitations
-
-- **Internet required at runtime** — Jina embeddings + rerank, Groq LLM. Phase 3 edge deployment will swap to local models (sentence-transformers + llama.cpp).
-- **No live vessel feed** — the vision path accepts image uploads, not RTSP streams.
-- **No authentication** — demo / pilot only, not production-hardened.
-- **Single-process vector store** — one FAISS index for 8 PDFs; needs distributed vector DB for 100+ documents.
+AI Sentinel Maritime Extended Demo: https://youtu.be/xdCJWSsU7hM OR https://drive.google.com/file/d/16CxejOU7ghPA7pFCtAl-jwIiuJH8bbct/view?usp=drive_link
 
 ## Team
 
